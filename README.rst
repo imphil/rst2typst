@@ -80,6 +80,18 @@ Use as library
 
 (TBD)
 
+Development
+===========
+
+To check the output of the spec and composite tests visually, pass
+``--render-pdfs`` to also render each test case to a PDF next to its
+``.pxml`` file. This needs the ``pdf`` extra.
+
+.. code:: console
+
+   uv sync --extra pdf
+   uv run pytest tests --render-pdfs
+
 License
 =======
 
