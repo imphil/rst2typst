@@ -1,5 +1,5 @@
 hello
 
-#line(100%)
+#line(length: 100%)
 
 world
