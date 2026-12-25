@@ -26,6 +26,10 @@ These characters are escaped anywhere.
 
   .. [#] ``>`` closes a label definition in Typst (e.g., ``<my-label>``),
      so a bare ``>`` would end an unintended label.
+- :literal:`@`: at sign [#]_
+
+  .. [#] ``@`` starts a reference to a label in Typst (e.g., ``@my-label``),
+     so a bare ``@`` followed by a word would refer to a label that does not exist.
 - :literal:`\\`: backslash [#]_
 
   .. [#] ``\`` is the escape character in Typst and also produces a forced line break when used alone.

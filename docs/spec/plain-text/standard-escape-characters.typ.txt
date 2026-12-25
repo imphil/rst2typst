@@ -3,6 +3,7 @@ Target to escape are ...
 - Dollar sign (\$) is the math mode delimiter.
 - Asterisk (\*) is mark for strong text.
 - Bracket signs (\< and \>) are used as label.
+- At sign (\@) is used as reference to label.
 - Backslash (\\) is escape character.
 - Underscore (\_) is mark for emphasized text.
 - Backtick (\`) is mark for raw text.
